@@ -1,0 +1,4 @@
+autogen-agentchat
+autogen-ext[anthropic]
+tiktoken
+python-dotenv
